@@ -1,0 +1,94 @@
+/* podpacer-kit v1 — tokens et composants communs (podpacer.cc, me.podpacer.cc, tmb.podpacer.cc).
+   Source : mjrgr/mjrgr assets/kit/. Les valeurs reprennent celles du portail (apps/homepage du homelab).
+   Un site peut redéfinir --accent / --accent-soft / --accent-ring (et ses polices) APRÈS ce fichier. */
+:root {
+  color-scheme: dark;
+  --bg: #131417; --surface: #191B1F; --surface-2: #1F2227; --surface-3: #262A30;
+  --line: rgba(255,255,255,.07); --line-2: rgba(255,255,255,.12);
+  --text: #E6E7EA; --text-2: #A1A6B0; --text-3: #6B7280;
+  --accent: #22D3EE; --accent-soft: rgba(34,211,238,.12); --accent-ring: rgba(34,211,238,.35);
+  --green: #34D399; --red: #F87171; --amber: #FBBF24; --slate: #64748B;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -12px rgba(0,0,0,.6);
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --r: 10px; --r-s: 7px; --ease: cubic-bezier(.2,.7,.2,1); --t: 140ms;
+  --head-h: 56px; --pad: 16px;
+}
+:root[data-theme="light"] { color-scheme: light;
+  --bg: #F6F7F8; --surface: #FFFFFF; --surface-2: #F1F2F4; --surface-3: #E9EBEE;
+  --line: rgba(17,24,39,.08); --line-2: rgba(17,24,39,.16);
+  --text: #16181D; --text-2: #5B616E; --text-3: #8A909B;
+  --accent: #0891B2; --accent-soft: rgba(8,145,178,.1); --accent-ring: rgba(8,145,178,.3);
+  --green: #059669; --red: #DC2626; --amber: #D97706;
+  --shadow: 0 1px 2px rgba(17,24,39,.06), 0 12px 32px -12px rgba(17,24,39,.18);
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="auto"] { color-scheme: light;
+    --bg: #F6F7F8; --surface: #FFFFFF; --surface-2: #F1F2F4; --surface-3: #E9EBEE;
+    --line: rgba(17,24,39,.08); --line-2: rgba(17,24,39,.16);
+    --text: #16181D; --text-2: #5B616E; --text-3: #8A909B;
+    --accent: #0891B2; --accent-soft: rgba(8,145,178,.1); --accent-ring: rgba(8,145,178,.3);
+    --green: #059669; --red: #DC2626; --amber: #D97706;
+    --shadow: 0 1px 2px rgba(17,24,39,.06), 0 12px 32px -12px rgba(17,24,39,.18);
+  }
+}
+
+/* ── En-tête commun ─────────────────────────────────────────────────────────── */
+.pp-top { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.pp-top-in { display: flex; align-items: center; gap: 12px; height: var(--head-h); }
+.pp-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 600; letter-spacing: -.02em; flex: none; }
+.pp-nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+.pp-nav::-webkit-scrollbar { display: none; }
+.pp-nav a { padding: 6px 10px; border-radius: var(--r-s); color: var(--text-2); text-decoration: none; font-size: 13.5px; white-space: nowrap; transition: background var(--t), color var(--t); }
+.pp-nav a:hover { background: var(--surface-2); color: var(--text); }
+.pp-nav a[aria-current="page"] { color: var(--text); background: var(--surface-2); }
+.pp-actions { display: flex; align-items: center; gap: 6px; flex: none; }
+.pp-nav + .pp-actions { margin-left: 4px; }
+.pp-ib { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 32px; min-width: 32px; padding: 0 8px;
+  border-radius: var(--r-s); border: 1px solid var(--line); background: transparent; color: var(--text-2); cursor: pointer; font: inherit;
+  transition: background var(--t), color var(--t), border-color var(--t); }
+.pp-ib:hover { background: var(--surface-2); color: var(--text); }
+.pp-ib[aria-expanded="true"] { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.pp-ib svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pp-kbd { font: 500 11px var(--mono); padding: 1px 5px; border-radius: 5px; border: 1px solid var(--line-2); color: var(--text-3); background: var(--surface-2); }
+@media (max-width: 640px) { .pp-ib .pp-kbd { display: none; } .pp-nav a { padding: 6px 8px; } }
+
+/* ── Popover de réglages ────────────────────────────────────────────────────── */
+.pp-pop { position: absolute; z-index: 40; width: 290px; max-width: calc(100vw - 16px); padding: 6px; border-radius: var(--r);
+  border: 1px solid var(--line-2); background: var(--surface); box-shadow: var(--shadow); color: var(--text); font: 400 14px/1.5 var(--sans);
+  animation: pp-pop var(--t) var(--ease); }
+.pp-pop-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 8px; }
+.pp-pop-lbl { font-size: 12.5px; color: var(--text-2); }
+.pp-seg { display: inline-flex; padding: 2px; border-radius: var(--r-s); background: var(--surface-2); border: 1px solid var(--line); }
+.pp-seg button { padding: 4px 9px; border: 0; border-radius: 5px; background: transparent; color: var(--text-2); font: 500 12px var(--sans); cursor: pointer; transition: background var(--t), color var(--t); }
+.pp-seg button:hover { color: var(--text); }
+.pp-seg button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,.2); }
+.pp-sel { height: 30px; padding: 0 8px; border-radius: var(--r-s); border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font: 400 12.5px var(--sans); }
+@keyframes pp-pop { from { opacity: 0; transform: translateY(-4px); } }
+
+/* ── Palette de commandes ───────────────────────────────────────────────────── */
+.pp-noscroll { overflow: hidden; }
+.pp-cmdk { position: fixed; inset: 0; z-index: 60; display: grid; place-items: start center; padding: 12vh 12px 12px;
+  background: color-mix(in srgb, #000 45%, transparent); backdrop-filter: blur(2px); }
+.pp-cmdk[hidden] { display: none; }
+.pp-cmdk-box { width: min(620px, 100%); max-height: 70vh; display: flex; flex-direction: column; overflow: hidden; border-radius: 12px;
+  border: 1px solid var(--line-2); background: var(--surface); box-shadow: var(--shadow); animation: pp-pop var(--t) var(--ease); font: 400 14px/1.5 var(--sans); color: var(--text); }
+.pp-cmdk-in { width: 100%; height: 48px; padding: 0 16px; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--text); font: 400 15px var(--sans); outline: none; }
+.pp-cmdk-list { list-style: none; margin: 0; padding: 6px; overflow-y: auto; }
+.pp-cmdk-group { padding: 8px 10px 4px; font: 600 11px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); }
+.pp-cmdk-item { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 8px 10px; border-radius: var(--r-s); cursor: pointer; }
+.pp-cmdk-item.pp-sub .pp-cmdk-lbl { padding-left: 14px; color: var(--text-2); }
+.pp-cmdk-item[aria-selected="true"] { background: var(--accent-soft); }
+.pp-cmdk-item[aria-selected="true"] .pp-cmdk-lbl { color: var(--text); }
+.pp-cmdk-hint { font-size: 12px; color: var(--text-3); text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 45%; }
+.pp-cmdk-empty { padding: 18px; text-align: center; color: var(--text-3); }
+
+/* ── Liens communs (pied de page) ───────────────────────────────────────────── */
+.pp-sites { font: 400 12.5px var(--mono); color: var(--text-3); }
+.pp-sites a { color: var(--text-2); text-decoration: none; }
+.pp-sites a:hover { color: var(--accent); }
+.pp-sites .pp-here { color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) { .pp-pop, .pp-cmdk-box { animation: none; } }
+@media print { .pp-top, .pp-pop, .pp-cmdk, [data-pp-cmdk], [data-pp-settings] { display: none !important; } }
