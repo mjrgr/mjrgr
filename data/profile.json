@@ -29,7 +29,7 @@
     "├─ Based in France",
     "├─ 20+ years building, scaling, and hardening production systems",
     "├─ Core domains: Kubernetes, platform engineering, CI/CD, GitOps",
-    "├─ Cloud scope: AWS, GCP, OVH, OpenStack, VMware and hybrid environments",
+    "├─ Cloud scope: AWS, OVH, OpenStack, VMware and hybrid environments",
     "├─ Certified: CKAD — Certified Kubernetes Application Developer (2025, score 97 %)",
     "└─ Signature move: turning manual chaos into calm, repeatable automation"
   ],
@@ -44,7 +44,7 @@
       { "name": "Kubernetes", "color": "326CE5", "logo": "kubernetes" }, { "name": "Helm", "color": "0F1689", "logo": "helm" }, { "name": "Docker", "color": "2496ED", "logo": "docker" },
       { "name": "Rancher / DKP", "color": "0075A8", "logo": "rancher" }, { "name": "Istio", "color": "466BB0", "logo": "istio" }, { "name": "Cilium", "color": "F6D55C", "logo": "cilium" } ] },
     { "emoji": "☁️", "title": "Cloud & IaaS", "items": [
-      { "name": "AWS", "color": "FF9900", "logo": "amazonwebservices" }, { "name": "GCP", "color": "4285F4", "logo": "googlecloud" }, { "name": "OVH", "color": "0078D4", "logo": "ovh" },
+      { "name": "AWS", "color": "FF9900", "logo": "amazonwebservices" }, { "name": "OVH", "color": "0078D4", "logo": "ovh" },
       { "name": "OpenStack", "color": "ED1944", "logo": "openstack" }, { "name": "VMware", "color": "607078", "logo": "vmware" }, { "name": "Morpheus (CMP)", "color": "00A1E0" } ] },
     { "emoji": "🔁", "title": "CI/CD & GitOps", "items": [
       { "name": "GitHub Actions", "color": "2088FF", "logo": "githubactions" }, { "name": "GitLab CI", "color": "FC6D26", "logo": "gitlab" }, { "name": "Jenkins", "color": "D24939", "logo": "jenkins" },

@@ -38,7 +38,7 @@ Mehdi JAQIR-GRANGER
 ├─ Based in France
 ├─ 20+ years building, scaling, and hardening production systems
 ├─ Core domains: Kubernetes, platform engineering, CI/CD, GitOps
-├─ Cloud scope: AWS, GCP, OVH, OpenStack, VMware and hybrid environments
+├─ Cloud scope: AWS, OVH, OpenStack, VMware and hybrid environments
 ├─ Certified: CKAD — Certified Kubernetes Application Developer (2025, score 97 %)
 └─ Signature move: turning manual chaos into calm, repeatable automation
 ```
@@ -59,7 +59,6 @@ Mehdi JAQIR-GRANGER
 
 ### ☁️ Cloud & IaaS
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![OVH](https://img.shields.io/badge/OVH-0078D4?style=for-the-badge&logo=ovh&logoColor=white)
 ![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
