@@ -104,6 +104,15 @@ h1 { margin: 0 0 14px; font-size: clamp(32px, 6vw, 56px); line-height: 1.05; let
 .cards a { text-decoration: none; color: var(--accent); }
 .cards a:hover { text-decoration: underline; }
 
+/* Certification */
+.cert { display: flex; align-items: center; gap: 14px; margin-top: 14px; padding: 12px 14px; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); text-decoration: none; transition: border-color var(--t), transform var(--t); }
+.cert:hover { border-color: var(--line-2); transform: translateY(-1px); }
+.cert img { width: 56px; height: 56px; flex: none; border-radius: 8px; }
+.cert span { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.cert b { font-weight: 600; }
+.cert small { font-size: 12.5px; color: var(--text-2); }
+.cert .i { color: var(--text-3); }
+
 /* Pied de page */
 .foot { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding-top: 18px; padding-bottom: calc(18px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); font-size: 12.5px; color: var(--text-3); }
 .foot a { display: inline-flex; align-items: center; gap: 5px; color: var(--text-3); text-decoration: none; }
