@@ -1,0 +1,221 @@
+{
+  "_comment": "Source unique du profil : index.html, README.md et les CV (cv/*.html puis PDF) sont générés par scripts/build.mjs. Ne pas éditer les fichiers générés à la main.",
+  "name": "Mehdi JAQIR-GRANGER",
+  "firstName": "Mehdi",
+  "handle": "mjrgr",
+  "site": "https://me.podpacer.cc",
+  "title": { "en": "Senior DevOps / Platform Engineer", "fr": "Senior DevOps / Platform Engineer" },
+  "years": "20+",
+  "tagline": { "en": "Kubernetes, platform engineering, CI/CD, GitOps. Trail runner.", "fr": "Kubernetes, platform engineering, CI/CD, GitOps. Traileur." },
+  "typed": ["DevOps Engineer @ Docaposte", "☁️ Kubernetes Nerd (CKAD)", "🏔️ Trail Runner", "🪂 Paraglider", "GitOps believer"],
+  "quote": "Automate everything. Trust the pipeline. Ship fearlessly.",
+  "contact": {
+    "email": "mehdi.jaqir@gmail.com",
+    "phone": "06 64 53 88 28",
+    "city": { "en": "Coudoux (13), France", "fr": "Coudoux (13), France" }
+  },
+  "links": [
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/mehdi-jaqir-granger-51169679/", "icon": "in", "badge": { "color": "0077B5", "logo": "linkedin" } },
+    { "id": "github", "label": "GitHub", "url": "https://github.com/mjrgr", "icon": "gh", "badge": { "color": "181717", "logo": "github" } },
+    { "id": "betrail", "label": "BeTrail", "url": "https://www.betrail.run/runner/jaqir-granger.mohamed.el.mehdi", "icon": "run", "badge": { "color": "34A853", "logo": "strava" } },
+    { "id": "linktree", "label": "Linktree", "url": "https://linktr.ee/mjrgr", "icon": "link", "badge": { "color": "43E55E", "logo": "linktree" } },
+    { "id": "email", "label": "Email", "url": "mailto:mehdi.jaqir@gmail.com", "icon": "mail", "badge": { "color": "EA4335", "logo": "gmail" } }
+  ],
+  "whoami": [
+    "├─ Senior DevOps / Platform Engineer",
+    "├─ DevOps / Platform Engineer @ Docaposte, DCP Services team (since Feb 2026)",
+    "│  └─ sovereign cloud platform (DCP): Kubernetes (DKP), self-service managed",
+    "│     services (incl. databases as a service), GitOps, Harbor, ISO 27001",
+    "├─ Based in France",
+    "├─ 20+ years building, scaling, and hardening production systems",
+    "├─ Core domains: Kubernetes, platform engineering, CI/CD, GitOps",
+    "├─ Cloud scope: AWS, GCP, OVH, OpenStack, VMware and hybrid environments",
+    "├─ Certified: CKAD — Certified Kubernetes Application Developer (2025, score 97 %)",
+    "└─ Signature move: turning manual chaos into calm, repeatable automation"
+  ],
+  "facts": [
+    { "value": "20+", "label": "years in production" },
+    { "value": "K8s", "label": "platform engineering, GitOps" },
+    { "value": "CKAD", "label": "Kubernetes certified, 97 % (2025)" },
+    { "value": "DevOps @ Docaposte", "label": "DCP Services team, since Feb 2026" }
+  ],
+  "stack": [
+    { "emoji": "☸️", "title": "Orchestration & containers", "items": [
+      { "name": "Kubernetes", "color": "326CE5", "logo": "kubernetes" }, { "name": "Helm", "color": "0F1689", "logo": "helm" }, { "name": "Docker", "color": "2496ED", "logo": "docker" },
+      { "name": "Rancher / DKP", "color": "0075A8", "logo": "rancher" }, { "name": "Istio", "color": "466BB0", "logo": "istio" }, { "name": "Cilium", "color": "F6D55C", "logo": "cilium" } ] },
+    { "emoji": "☁️", "title": "Cloud & IaaS", "items": [
+      { "name": "AWS", "color": "FF9900", "logo": "amazonwebservices" }, { "name": "GCP", "color": "4285F4", "logo": "googlecloud" }, { "name": "OVH", "color": "0078D4", "logo": "ovh" },
+      { "name": "OpenStack", "color": "ED1944", "logo": "openstack" }, { "name": "VMware", "color": "607078", "logo": "vmware" }, { "name": "Morpheus (CMP)", "color": "00A1E0" } ] },
+    { "emoji": "🔁", "title": "CI/CD & GitOps", "items": [
+      { "name": "GitHub Actions", "color": "2088FF", "logo": "githubactions" }, { "name": "GitLab CI", "color": "FC6D26", "logo": "gitlab" }, { "name": "Jenkins", "color": "D24939", "logo": "jenkins" },
+      { "name": "Argo CD", "color": "EF7B4D", "logo": "argo" }, { "name": "Flux", "color": "5468FF", "logo": "flux" }, { "name": "Harbor / Artifact Hub", "color": "60B932", "logo": "harbor" } ] },
+    { "emoji": "🗄️", "title": "Databases as a service", "items": [
+      { "name": "PostgreSQL · CloudNativePG", "color": "336791", "logo": "postgresql" }, { "name": "MariaDB", "color": "003545", "logo": "mariadb" }, { "name": "MongoDB", "color": "47A248", "logo": "mongodb" },
+      { "name": "Redis", "color": "DC382D", "logo": "redis" }, { "name": "OpenSearch", "color": "005EB8", "logo": "opensearch" } ] },
+    { "emoji": "🏗️", "title": "IaC & config management", "items": [
+      { "name": "OpenTofu", "color": "FFDA18", "logo": "opentofu" }, { "name": "Ansible", "color": "EE0000", "logo": "ansible" } ] },
+    { "emoji": "🔐", "title": "Security & identity", "items": [
+      { "name": "OpenBao", "color": "F2B33D" }, { "name": "Keycloak", "color": "4D4D4D", "logo": "keycloak" }, { "name": "Authentik", "color": "FD4B2D", "logo": "authentik" }, { "name": "ISO 27001", "color": "1F8A70" } ] },
+    { "emoji": "📊", "title": "Observability", "items": [
+      { "name": "Prometheus", "color": "E6522C", "logo": "prometheus" }, { "name": "Grafana", "color": "F46800", "logo": "grafana" }, { "name": "Loki", "color": "F2C94C", "logo": "grafana" }, { "name": "OpenTelemetry", "color": "7B61FF", "logo": "opentelemetry" } ] },
+    { "emoji": "💻", "title": "Languages & scripting", "items": [
+      { "name": "Bash", "color": "4EAA25", "logo": "gnubash" }, { "name": "Java", "color": "CB171E", "logo": "openjdk" }, { "name": "Go", "color": "00ADD8", "logo": "go" }, { "name": "Python", "color": "3776AB", "logo": "python" }, { "name": "YAML", "color": "CB171E", "logo": "yaml" } ] },
+    { "emoji": "🤖", "title": "AI tooling", "items": [
+      { "name": "Claude Code", "color": "D97757", "logo": "claude" }, { "name": "MCP servers", "color": "A78BFA" }, { "name": "Local RAG", "color": "22D3EE" } ] }
+  ],
+  "github": {
+    "streak": "https://streak-stats.demolab.com/?user=mjrgr&theme=tokyonight&hide_border=true&border_radius=12",
+    "chart": "https://ghchart.rshah.org/22D3EE/mjrgr",
+    "snake": "https://raw.githubusercontent.com/mjrgr/mjrgr/refs/heads/output/github-snake.svg",
+    "snakeDark": "https://raw.githubusercontent.com/mjrgr/mjrgr/refs/heads/output/github-snake-dark.svg"
+  },
+  "beyond": {
+    "lead": "Same operating model, different terrain: endurance, focus, recovery, repeat.",
+    "items": [
+      { "icon": "🏔️", "title": "Trail running", "text": "Coudoux Olympique. Grand Trail de Serre‑Ponçon 2026: 70 km / 4 250 m D+ in 13h47. Tour du Mont‑Blanc, June 2026: 168 km in 5 days. 10 km in 37:39 (Ekiden de Marseille, Nov 2026). Next: MaXi‑Race Annecy, 100 km, May 2027." },
+      { "icon": "🪂", "title": "Paragliding", "text": "New since 2026: flying the Provence sites, from Signes to the Alpilles." },
+      { "icon": "🚴", "title": "Cycling", "text": "Long rides, changing terrain, and a reliable way to reset after the week." },
+      { "icon": "🏉", "title": "Rugby", "text": "As a loyal **Stade Toulousain** 🟥⬛ supporter, I never miss a match." },
+      { "icon": "🛫", "title": "Travelling", "text": "New places, new food, and the perspective shift that comes with moving around." },
+      { "icon": "🧘", "title": "Yoga", "text": "Mobility, breathing, and the reset button after noisy production weeks." }
+    ]
+  },
+  "projects": [
+    { "icon": "🧊", "title": "podpacer.cc — Homelab", "url": "https://podpacer.cc", "text": "Single‑node K3s, Cilium, Flux GitOps, Authentik SSO, Cloudflare Tunnel. Everything as code, backups tested." },
+    { "icon": "🥾", "title": "Tour du Mont‑Blanc roadbook", "url": "https://tmb.podpacer.cc", "text": "5 stages, 168 km, 9 419 m D+ with Team Coudoux — the plan, the real stats and the photos." },
+    { "icon": "🧠", "title": "Second brain", "text": "A private, local RAG over GitHub, Strava, Google and Garmin data (Kenjaku + Claude Code): meeting notes, decisions, training logs and a running coach, all on my machine." }
+  ],
+  "cert": {
+    "name": "CKAD — Certified Kubernetes Application Developer",
+    "issuer": "The Linux Foundation",
+    "date": { "en": "March 2025", "fr": "mars 2025" },
+    "score": "97 %",
+    "url": "https://www.credly.com/badges/3e1c9359-d342-4803-9997-95909f023002",
+    "image": "https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/linkedin_thumb_blob"
+  },
+  "resume": { "en": "cv-mjg-en.pdf", "fr": "cv-mjg-fr.pdf" },
+  "footer": "Built with ❤️, YAML, and way too much `kubectl`",
+  "cv": {
+    "summary": {
+      "en": "Senior DevOps / Platform Engineer with 20+ years in production systems, specialised in Kubernetes, CI/CD and GitOps on cloud and on‑premises platforms (AWS, OVH, OpenStack, VMware). I design robust, automated platforms that speed up delivery without trading off reliability or security. Kubernetes certified (CKAD), I combine hands‑on expertise with leadership to move teams towards an effective DevOps culture.",
+      "fr": "Senior DevOps / Platform Engineer, 20+ ans en production, spécialisé Kubernetes, CI/CD et GitOps sur plateformes cloud et on‑premise (AWS, OVH, OpenStack, VMware). Je conçois des plateformes robustes et automatisées qui accélèrent les livraisons sans sacrifier la fiabilité ni la sécurité. Certifié Kubernetes (CKAD), j'allie expertise terrain et leadership pour faire progresser les équipes vers une culture DevOps efficace."
+    },
+    "skills": [
+      { "label": { "en": "Kubernetes & platforms", "fr": "Kubernetes & plateformes" }, "items": "Kubernetes (Rancher, DKP, on‑prem), Helm, Docker, Cilium, Istio, Longhorn" },
+      { "label": { "en": "Cloud & IaaS", "fr": "Cloud & IaaS" }, "items": "AWS, OVH, OpenStack, VMware, Morpheus (CMP)" },
+      { "label": { "en": "CI/CD & GitOps", "fr": "CI/CD & GitOps" }, "items": "GitLab CI, GitHub Actions, Jenkins, Argo CD, Flux, Harbor / Artifact Hub, Nexus" },
+      { "label": { "en": "IaC & automation", "fr": "IaC & automatisation" }, "items": "OpenTofu / Terraform, Ansible, Packer, Go tooling" },
+      { "label": { "en": "Observability", "fr": "Observabilité" }, "items": "Prometheus, Grafana, Loki, OpenTelemetry, Jaeger, Elastic / OpenSearch" },
+      { "label": { "en": "Data & messaging", "fr": "Données & messaging" }, "items": "PostgreSQL (CloudNativePG), MariaDB, MongoDB, Redis, OpenSearch, Kafka, RabbitMQ" },
+      { "label": { "en": "Security & identity", "fr": "Sécurité & identité" }, "items": "OpenBao / Vault, Keycloak, Authentik, ISO 27001 practices" },
+      { "label": { "en": "Programming", "fr": "Langages" }, "items": "Go, Java, Kotlin, Groovy, Python, Bash" },
+      { "label": { "en": "AI tooling", "fr": "Outillage IA" }, "items": "Claude Code, MCP servers, local RAG" }
+    ],
+    "languages": { "en": "French (native), English (professional)", "fr": "Français (natif), Anglais (professionnel)" },
+    "education": [
+      { "en": "Blagnac University Institute of Technology — DUT Computer Science (2‑year technical degree), 2005", "fr": "IUT de Blagnac — DUT Informatique, 2005" }
+    ],
+    "experience": [
+      {
+        "company": "Docaposte", "city": "Aix-en-Provence",
+        "period": { "en": "Feb 2026 – today", "fr": "fév. 2026 – aujourd'hui" },
+        "title": { "en": "DevOps / Platform Engineer — DCP Services team", "fr": "DevOps / Platform Engineer — équipe DCP Services" },
+        "intro": { "en": "Build and run of the DCP sovereign cloud platform: Kubernetes (DKP), OpenStack & VMware IaaS, self‑service managed services.", "fr": "Build et run de la plateforme cloud souverain DCP : Kubernetes (DKP), IaaS OpenStack & VMware, services managés en self‑service." },
+        "bullets": {
+          "en": [
+            "Managed services on Kubernetes: Helm charts of the DKP catalogue (PostgreSQL/CloudNativePG, MariaDB, MongoDB, Redis, OpenSearch), published on Harbor / Artifact Hub",
+            "GitOps delivery with Argo CD and GitLab CI, self‑service onboarding through Morpheus (CMP)",
+            "Platform hardening and ISO 27001 compliance (security rules, remediation), backup/restore and observability of DKP clusters",
+            "Captain Run rotation: incident response, level 2/3 support and post‑mortems"
+          ],
+          "fr": [
+            "Services managés sur Kubernetes : charts Helm du catalogue DKP (PostgreSQL/CloudNativePG, MariaDB, MongoDB, Redis, OpenSearch), publiés sur Harbor / Artifact Hub",
+            "Livraison GitOps avec Argo CD et GitLab CI, onboarding self‑service via Morpheus (CMP)",
+            "Durcissement de la plateforme et conformité ISO 27001 (règles de sécurité, remédiation), sauvegarde/restauration et observabilité des clusters DKP",
+            "Rotation Captain Run : réponse aux incidents, support N2/N3 et post‑mortems"
+          ]
+        },
+        "env": "DKP (Rancher/CAPI), OpenStack, VMware, Morpheus, Argo CD, GitLab CI, Helm, Harbor / Artifact Hub, CloudNativePG, MariaDB, MongoDB, Redis, OpenSearch, Longhorn, OpenBao, Keycloak, Prometheus/Grafana, Jira/Confluence"
+      },
+      {
+        "company": "HPS", "city": "Aix-en-Provence",
+        "period": { "en": "Jan 2020 – Jan 2026", "fr": "janv. 2020 – janv. 2026" },
+        "title": { "en": "Tech Lead DevOps", "fr": "Tech Lead DevOps" },
+        "intro": { "en": "Owner of the Kubernetes‑based DevOps platform.", "fr": "Responsable de la plateforme DevOps sous Kubernetes." },
+        "bullets": {
+          "en": [
+            "Administration of Kubernetes clusters, on‑premises and cloud (AWS/OVH)",
+            "Monitoring and observability: Grafana, Prometheus, Loki, OpenTelemetry, Jaeger",
+            "CI/CD with Jenkins pipelines; Go tooling (sidecar containers, jobs…); Gradle plugins",
+            "DevOps training, support and documentation for internal teams"
+          ],
+          "fr": [
+            "Administration de clusters Kubernetes, on‑premise et cloud (AWS/OVH)",
+            "Supervision et observabilité : Grafana, Prometheus, Loki, OpenTelemetry, Jaeger",
+            "CI/CD via pipelines Jenkins ; outillage en Go (sidecar containers, jobs…) ; plugins Gradle",
+            "Formation, support DevOps et documentation pour les équipes internes"
+          ]
+        },
+        "env": "AWS, OVH, VMware, Kubernetes, Rancher, Terraform, Grafana/Prometheus/Loki, OpenTelemetry/Jaeger, Elastic/OpenSearch, Kafka, Docker, Helm, Argo CD, Redis, Java 17, Go, Gradle, Jenkins, Sonar, Bitbucket/Jira/Confluence, Nexus"
+      },
+      {
+        "company": "Association Cocktail", "city": "Marseille",
+        "period": { "en": "May – Sep 2022", "fr": "mai – sept. 2022" },
+        "title": { "en": "DevOps Consultant", "fr": "Consultant DevOps" },
+        "intro": { "en": "Migration of legacy applications to Kubernetes.", "fr": "Migration des applications legacy vers Kubernetes." },
+        "bullets": {
+          "en": ["Installation and maintenance of Kubernetes clusters (OVH Cloud)", "CI/CD implementation (Jenkins / Argo CD), Helm chart packaging, Go development"],
+          "fr": ["Installation et maintenance de clusters Kubernetes (OVH Cloud)", "Mise en place de la CI/CD (Jenkins / Argo CD), packaging en charts Helm, développement Go"]
+        },
+        "env": "OVH, Kubernetes, Terraform, Helm, Docker, Argo CD, Go, Jenkins, GitLab"
+      },
+      {
+        "company": "Française des Jeux (FDJ)", "city": "Vitrolles",
+        "period": { "en": "Mar 2019 – Jan 2020", "fr": "mars 2019 – janv. 2020" },
+        "title": { "en": "DevOps Consultant", "fr": "Consultant DevOps" },
+        "intro": { "en": "Owner of the Elastic stack (Elasticsearch, Kibana, Logstash, NiFi).", "fr": "Responsable de la stack Elastic (Elasticsearch, Kibana, Logstash, NiFi)." },
+        "bullets": {
+          "en": ["Design and deployment of the on‑premises stack on OpenStack with Ansible, then migration to AWS with CloudFormation", "Integration into CI/CD pipelines (GitLab CI, Nexus); operations across all Elastic environments"],
+          "fr": ["Conception et déploiement de la stack on‑premise sur OpenStack via Ansible, puis migration vers AWS via CloudFormation", "Intégration dans des pipelines CI/CD (GitLab CI, Nexus) ; MCO sur l'ensemble des environnements Elastic"]
+        },
+        "env": "OpenStack, Linux, Ansible, Elasticsearch/Kibana/NiFi/Logstash, HAProxy/Keepalived, AWS (EC2/CloudFormation), Terraform, Packer, GitLab CI, Nexus"
+      },
+      {
+        "company": "IT-CE", "city": "Aix-en-Provence",
+        "period": { "en": "Jan 2018 – Mar 2019", "fr": "janv. 2018 – mars 2019" },
+        "title": { "en": "Technical Lead Java/Kotlin/Spring", "fr": "Lead technique Java/Kotlin/Spring" },
+        "intro": { "en": "DeepPurple — web/mobile customer account management application.", "fr": "DeepPurple — application web/mobile de gestion de compte client." },
+        "bullets": {
+          "en": ["Software architecture and development of back‑end micro‑services", "Technical support, Git workflow and code reviews (pull requests)"],
+          "fr": ["Architecture logicielle et développement de micro‑services back‑end", "Support technique, workflow Git et revues de code (pull requests)"]
+        },
+        "env": "Java/Kotlin, Spring Boot, REST/Swagger, MySQL, MongoDB, Docker, Maven, Jenkins 2, Atlassian (Bitbucket/Jira/Confluence)"
+      },
+      {
+        "company": "Diginext", "city": "Aix-en-Provence",
+        "period": { "en": "2014 – Jan 2018", "fr": "2014 – janv. 2018" },
+        "title": { "en": "Lead DevOps & Java", "fr": "Lead DevOps & Java" },
+        "intro": { "en": "Mobilitx — transportation data hub.", "fr": "Mobilitx — hub de données de transport." },
+        "bullets": {
+          "en": ["Java development; containerisation of applications, Jenkins and GitLab pipelines, Maven to Gradle migration", "Internal training (Git, Docker, Elastic); set‑up of GitLab for ticketing, repositories and code review; Elastic monitoring"],
+          "fr": ["Développement Java ; dockerisation des applications, pipelines Jenkins et GitLab, migration de Maven vers Gradle", "Formation interne (Git, Docker, Elastic) ; mise en place de GitLab (ticketing, dépôts, revue de code) ; supervision Elastic"]
+        },
+        "env": "Java, Docker, docker-machine, Jenkins, GitLab, Gradle, Elastic"
+      },
+      {
+        "company": "CS, Atos Origin, AKKA Group", "city": "",
+        "period": { "en": "2005 – 2014", "fr": "2005 – 2014" },
+        "title": { "en": "Developer / Lead Developer", "fr": "Développeur / Lead développeur" },
+        "intro": { "en": "Various Java/J2EE, Spring and C/C++ projects — telecom & industry (Orange, Airbus, EDF, aeronautics).", "fr": "Divers projets Java/J2EE, Spring et C/C++ — télécom & industrie (Orange, Airbus, EDF, aéronautique)." },
+        "bullets": { "en": [], "fr": [] },
+        "env": ""
+      }
+    ],
+    "projects": [
+      { "name": "podpacer.cc — Homelab", "url": "https://podpacer.cc", "text": { "en": "Single‑node K3s with Cilium, Flux GitOps, Authentik SSO, Cloudflare Tunnel, CloudNativePG, Prometheus/Grafana; everything as code, backups and disaster recovery tested.", "fr": "K3s mono‑nœud avec Cilium, Flux GitOps, Authentik SSO, Cloudflare Tunnel, CloudNativePG, Prometheus/Grafana ; tout en code, sauvegardes et reprise après sinistre testées." } },
+      { "name": "rpi-pool", "url": "https://github.com/mjrgr/rpi-pool", "text": { "en": "Java/Spring Boot/Pi4J application on Raspberry Pi: remote control of swimming‑pool relays and sensor readings (DHT11) through a responsive web UI and REST services (GPIO).", "fr": "Application Java/Spring Boot/Pi4J sur Raspberry Pi : commande à distance de relais de piscine et lecture de capteurs (DHT11) via une interface web responsive et des services REST (GPIO)." } },
+      { "name": "Bets 'n Fun", "url": "https://betsnfun.com", "text": { "en": "Android application: back‑office CI/CD on Heroku (CircleCI), production on an OVH VPS with Docker Compose, then Kubernetes on OVH deployed with Helm charts.", "fr": "Application Android : CI/CD du back‑office sur Heroku (CircleCI), production sur un VPS OVH avec Docker Compose, puis Kubernetes chez OVH déployé via charts Helm." } }
+    ],
+    "interests": { "en": "Trail running, paragliding, road cycling & MTB, yoga, rugby, travel, tech & innovation.", "fr": "Trail, parapente, vélo de route & VTT, yoga, rugby, voyages, tech & innovation." }
+  }
+}

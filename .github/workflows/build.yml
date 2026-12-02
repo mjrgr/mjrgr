@@ -1,0 +1,47 @@
+name: Build profile (site, README, CV PDFs)
+
+# Une seule source : data/profile.json. Ce workflow régénère index.html, README.md et les CV
+# (HTML puis PDF via Chrome headless) et commite le résultat sur la branche poussée.
+on:
+  push:
+    paths: ["data/**", "scripts/**", "assets/**", ".github/workflows/build.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate index.html, README.md and cv/*.html
+        run: node scripts/build.mjs
+
+      - name: Print the CVs to PDF (Chrome headless, A4)
+        run: |
+          for lang in fr en; do
+            google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
+              --run-all-compositor-stages-before-draw --virtual-time-budget=8000 \
+              --print-to-pdf="$PWD/cv-mjg-$lang.pdf" "file://$PWD/cv/cv-$lang.html"
+            ls -la "cv-mjg-$lang.pdf"
+          done
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html README.md cv/ cv-mjg-fr.pdf cv-mjg-en.pdf
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "build: regenerate site, README and CV PDFs from data/profile.json"
+          git push
