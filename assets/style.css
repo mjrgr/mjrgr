@@ -91,6 +91,7 @@ h1 { margin: 0 0 14px; font-size: clamp(32px, 6vw, 56px); line-height: 1.05; let
 .metrics a, .wide { display: block; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); overflow: hidden; }
 .metrics img, .wide img, .snake img { display: block; width: 100%; height: auto; }
 .wide { margin-top: 12px; }
+.wide.pad { padding: 14px; }
 .snake { display: block; margin-top: 12px; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); overflow: hidden; }
 
 /* Beyond */
