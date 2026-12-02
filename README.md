@@ -85,12 +85,9 @@ Mehdi JAQIR-GRANGER
 
 ## 📊 GitHub Metrics
 
-![Mehdi's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=mjrgr&hide=stars&count_private=true&show_icons=true&theme=tokyonight&border_radius=12&hide_border=true)
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mjrgr&layout=compact&theme=tokyonight&border_radius=12&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=mjrgr&theme=tokyonight&hide_border=true&border_radius=12)](https://github.com/mjrgr)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mjrgr&theme=tokyonight&hide_border=true&border_radius=12)](https://git.io/streak-stats)
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mjrgr&theme=tokyo-night&hide_border=true&area=true&area_color=00d4ff)](https://github.com/mjrgr)
+[![Contribution chart](https://ghchart.rshah.org/22D3EE/mjrgr)](https://github.com/mjrgr)
 
 ---
 
