@@ -13,7 +13,7 @@
  *   id: 'me' | 'tmb',
  *   lang: 'fr',                          // langue de la page affichée
  *   langUrl: (lang) => '/es/',           // URL de la même page dans une autre langue (null = absente)
- *   commands: () => [{ label, hint, href, keywords }],   // facultatif, ajouté aux sections détectées
+ *   commands: () => [{ label, hint, href | run, keywords, group }],   // facultatif, ajouté aux sections détectées
  * };
  * Balisage attendu : bouton [data-pp-cmdk], bouton [data-pp-settings], élément [data-pp-sites] (liens),
  * et facultativement [data-pp-i18n="clé"] pour les libellés du kit.
@@ -146,7 +146,7 @@
       var label = (h.getAttribute('data-pp-section') || h.textContent || '').replace(/\s+/g, ' ').trim();
       if (label) out.push({ group: t('sections'), label: label, href: '#' + h.id, kind: h.tagName === 'H3' ? 'sub' : 'sec' });
     });
-    (SITE.commands ? SITE.commands() : []).forEach(function (c) { out.push({ group: c.group || t('sections'), label: c.label, hint: c.hint, href: c.href, keywords: c.keywords }); });
+    (SITE.commands ? SITE.commands() : []).forEach(function (c) { out.push({ group: c.group || t('sections'), label: c.label, hint: c.hint, href: c.href, keywords: c.keywords, run: c.run }); });
     ['auto', 'dark', 'light'].forEach(function (th) { out.push({ group: t('commands'), label: t('themeTo') + t(th), run: function () { writePrefs({ theme: th }); applyTheme(th); } }); });
     LANGS.forEach(function (l) { if (l !== pageLang && urlFor(l)) out.push({ group: t('commands'), label: t('langTo') + LANG_NAMES[l], run: function () { goLang(l); } }); });
     SITES.forEach(function (s) { if (s.id !== SITE.id) out.push({ group: t('sites'), label: s.name, hint: tr(s.desc), href: s.url }); });

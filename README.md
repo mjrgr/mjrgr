@@ -123,8 +123,8 @@ Mehdi JAQIR-GRANGER
 
 | Outside work | What it looks like |
 |---|---|
-| 🏔️ Trail running | Coudoux Olympique. Grand Trail de Serre‑Ponçon 2026: 70 km / 4 250 m D+ in 13h47. Tour du Mont‑Blanc, June 2026: 168 km in 5 days. 10 km in 37:39 (Ekiden de Marseille, Nov 2026). Next: MaXi‑Race Annecy, 100 km, May 2027. |
-| 🪂 Paragliding | New since 2026: flying the Provence sites, from Signes to the Alpilles. |
+| 🏔️ Trail running | Trail is where I think best: long climbs and legs that never lie. With Coudoux Olympique I finished the Grand Trail de Serre‑Ponçon (70 km / 4 250 m D+ in 13h47), crossed the [Tour du Mont‑Blanc](https://tmb.podpacer.cc/en/) in five days with Team Coudoux (168 km), and still squeezed in a 37:39 10 km at the Marseille Ekiden. Next stop: the **MaXi‑Race Annecy, 100 km**, in May 2027. |
+| 🪂 Paragliding | I started in 2026 on the Provence sites, from Signes to the Alpilles: read the sky, check the wing, then commit to take‑off. A pre‑flight check is just a deployment checklist with a better view. Where it’s heading: **hike & fly**, climbing on foot and flying back down, where trail legs meet the wing. |
 | 🚴 Cycling | Long rides, changing terrain, and a reliable way to reset after the week. |
 | 🏉 Rugby | As a loyal **Stade Toulousain** 🟥⬛ supporter, I never miss a match. |
 | 🛫 Travelling | New places, new food, and the perspective shift that comes with moving around. |

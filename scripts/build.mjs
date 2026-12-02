@@ -8,7 +8,9 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = JSON.parse(readFileSync(join(ROOT, 'data/profile.json'), 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');          // **gras** → <b> (texte déjà échappé)
+// **gras** → <b>, [texte](https://… ou /…) → <a> (texte déjà échappé ; ext() est défini plus bas, appelé au rendu)
+const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  .replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)/g, (_, txt, url) => `<a href="${url}"${ext(url)}>${txt}</a>`);
 const L = (obj, lang) => (obj && typeof obj === 'object' && !Array.isArray(obj)) ? obj[lang] : obj;
 const GEN = '<!-- Fichier généré par scripts/build.mjs à partir de data/profile.json : ne pas éditer à la main. -->';
 
