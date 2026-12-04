@@ -44,20 +44,20 @@
     },
     { "id": "github", "label": "GitHub", "url": "https://github.com/mjrgr", "icon": "gh", "badge": { "color": "181717", "logo": "github" } },
     {
-      "id": "betrail",
+      "id": "betrail", "group": "sport",
       "label": "BeTrail",
       "url": "https://www.betrail.run/runner/jaqir-granger.mohamed.el.mehdi",
       "icon": "run",
       "badge": { "color": "34A853", "logo": "" }
     },
     {
-      "id": "utmb",
+      "id": "utmb", "group": "sport",
       "label": "UTMB Index",
       "url": "https://utmb.world/fr/runner/4290316.mohamedelmahd.jaqirgranger",
       "icon": "mtn",
       "badge": { "color": "00205B", "logo": "" }
     },
-    { "id": "strava", "label": "Strava", "url": "https://www.strava.com/athletes/mjaqir", "icon": "strava", "badge": { "color": "FC4C02", "logo": "strava" } },
+    { "id": "strava", "group": "sport", "label": "Strava", "url": "https://www.strava.com/athletes/mjaqir", "icon": "strava", "badge": { "color": "FC4C02", "logo": "strava" } },
     { "id": "linktree", "label": "Linktree", "url": "https://linktr.ee/mjrgr", "icon": "link", "badge": { "color": "43E55E", "logo": "linktree" } },
     {
       "id": "email",

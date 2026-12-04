@@ -93,7 +93,7 @@ ${LANGS.filter(l => l !== lang).map(l => `<meta property="og:locale:alternate" c
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" />
 <link rel="stylesheet" href="/assets/kit/podpacer-kit.css?v=1" />
-<link rel="stylesheet" href="/assets/style.css?v=5" />
+<link rel="stylesheet" href="/assets/style.css?v=6" />
 <script>${cfg}</script>
 <script src="/assets/kit/podpacer-kit.js?v=1" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
@@ -126,8 +126,11 @@ ${['about', 'stack', 'github', 'beyond', 'resume'].map(k => `      <a href="#${k
     <p class="tagline mono"><span class="typed" id="typed" data-lines="${esc(t(P.typed).join('|'))}"></span><span class="caret" aria-hidden="true"></span></p>
     <blockquote class="quote">“${esc(t(P.quote))}”</blockquote>
     <div class="actions">
-${P.links.map(l => `      <a class="btn" href="${l.url}"${ext(l.url)}>${use(l.icon)}${esc(t(l.label))}${level(l) ? `<span class="lvl mono">${esc(level(l))}</span>` : ''}</a>`).join('\n')}
+${P.links.filter(l => l.group !== 'sport').map(l => `      <a class="btn" href="${l.url}"${ext(l.url)}>${use(l.icon)}${esc(t(l.label))}${level(l) ? `<span class="lvl mono">${esc(level(l))}</span>` : ''}</a>`).join('\n')}
       <a class="btn btn-primary" href="#resume">${use('dl')}${esc(t(U.heroResume))}</a>
+    </div>
+    <div class="actions actions-2">
+${P.links.filter(l => l.group === 'sport').map(l => `      <a class="btn" href="${l.url}"${ext(l.url)}>${use(l.icon)}${esc(t(l.label))}${level(l) ? `<span class="lvl mono">${esc(level(l))}</span>` : ''}</a>`).join('\n')}
     </div>
   </section>
 
