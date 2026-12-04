@@ -3,7 +3,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehdi-jaqir-granger-51169679/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mjrgr)
-[![BeTrail](https://img.shields.io/badge/BeTrail-34A853?style=for-the-badge)](https://www.betrail.run/runner/jaqir-granger.mohamed.el.mehdi)
+[![BeTrail](https://img.shields.io/badge/BeTrail_50.66-34A853?style=for-the-badge)](https://www.betrail.run/runner/jaqir-granger.mohamed.el.mehdi)
 [![Strava](https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white)](https://www.strava.com/athletes/mjaqir)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/mjrgr)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehdi.jaqir@gmail.com)
