@@ -50,7 +50,7 @@
       "icon": "run",
       "badge": { "color": "34A853", "logo": "" }
     },
-    { "id": "strava", "label": "Strava", "url": "https://www.strava.com/athletes/18251954", "icon": "strava", "badge": { "color": "FC4C02", "logo": "strava" } },
+    { "id": "strava", "label": "Strava", "url": "https://www.strava.com/athletes/mjaqir", "icon": "strava", "badge": { "color": "FC4C02", "logo": "strava" } },
     { "id": "linktree", "label": "Linktree", "url": "https://linktr.ee/mjrgr", "icon": "link", "badge": { "color": "43E55E", "logo": "linktree" } },
     {
       "id": "email",
