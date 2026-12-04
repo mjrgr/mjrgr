@@ -51,12 +51,11 @@
       "badge": { "color": "34A853", "logo": "" }
     },
     {
-      "id": "itra",
-      "label": "ITRA",
-      "url": "https://itra.run/RunnerSpace/JAQIR.GRANGER.Mohamed.El.Mehdi/2650625",
+      "id": "utmb",
+      "label": "UTMB Index",
+      "url": "https://utmb.world/fr/runner/4290316.mohamedelmahd.jaqirgranger",
       "icon": "mtn",
-      "level": null,
-      "badge": { "color": "E2001A", "logo": "" }
+      "badge": { "color": "00205B", "logo": "" }
     },
     { "id": "strava", "label": "Strava", "url": "https://www.strava.com/athletes/mjaqir", "icon": "strava", "badge": { "color": "FC4C02", "logo": "strava" } },
     { "id": "linktree", "label": "Linktree", "url": "https://linktr.ee/mjrgr", "icon": "link", "badge": { "color": "43E55E", "logo": "linktree" } },

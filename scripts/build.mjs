@@ -7,10 +7,10 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = JSON.parse(readFileSync(join(ROOT, 'data/profile.json'), 'utf8'));
-// Niveau BeTrail : écrit par scripts/betrail.mjs (CI, clé d'API en secret GitHub) ; absent → bouton sans niveau
-const BETRAIL = existsSync(join(ROOT, 'data/betrail.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/betrail.json'), 'utf8')) : null;
-// Indice ITRA : champ « level » du lien dans profile.json, tenu à la main (itra.run impose un captcha aux robots)
-const level = (l) => (l.id === 'betrail' && BETRAIL && BETRAIL.level != null) ? String(BETRAIL.level) : (l.level != null ? String(l.level) : '');
+// Niveau BeTrail et UTMB Index : data/<id>.json écrits par la CI (scripts/betrail.mjs, scripts/utmb.mjs) ;
+// fichier absent → bouton sans chiffre
+const LEVELS = Object.fromEntries(['betrail', 'utmb'].map(id => [id, existsSync(join(ROOT, `data/${id}.json`)) ? JSON.parse(readFileSync(join(ROOT, `data/${id}.json`), 'utf8')).level : null]));
+const level = (l) => LEVELS[l.id] != null ? String(LEVELS[l.id]) : '';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // **gras** → <b>, [texte](https://… ou /…) → <a> (texte déjà échappé ; ext() est défini plus bas, appelé au rendu)
 const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
