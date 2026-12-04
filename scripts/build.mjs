@@ -1,12 +1,15 @@
 #!/usr/bin/env node
 /* Génère index.html (anglais) et {fr,es,it}/index.html, README.md et cv/cv-{fr,en}.html à partir de data/profile.json.
    Aucune dépendance : `node scripts/build.mjs`. Les PDF sont imprimés par le workflow GitHub (Chrome headless). */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = JSON.parse(readFileSync(join(ROOT, 'data/profile.json'), 'utf8'));
+// Niveau BeTrail : écrit par scripts/betrail.mjs (CI, clé d'API en secret GitHub) ; absent → bouton sans niveau
+const BETRAIL = existsSync(join(ROOT, 'data/betrail.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/betrail.json'), 'utf8')) : null;
+const level = (l) => (l.id === 'betrail' && BETRAIL && BETRAIL.level != null) ? String(BETRAIL.level) : '';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // **gras** → <b>, [texte](https://… ou /…) → <a> (texte déjà échappé ; ext() est défini plus bas, appelé au rendu)
 const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
@@ -33,6 +36,7 @@ const ICONS = {
   mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
   in: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>',
   link: '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
+  strava: '<path fill="currentColor" stroke="none" d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/>',
   run: '<circle cx="15" cy="4" r="2"/><path d="m8 22 3-7 3 2v5M5 13l3-4 4-1 3 3 4 1M9 11l-2 6"/>',
   gh: '<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1s-1.2-.4-3.9 1.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.5 3.3 6.7 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/>',
 };
@@ -87,7 +91,7 @@ ${LANGS.filter(l => l !== lang).map(l => `<meta property="og:locale:alternate" c
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" />
 <link rel="stylesheet" href="/assets/kit/podpacer-kit.css?v=1" />
-<link rel="stylesheet" href="/assets/style.css?v=4" />
+<link rel="stylesheet" href="/assets/style.css?v=5" />
 <script>${cfg}</script>
 <script src="/assets/kit/podpacer-kit.js?v=1" defer></script>
 <script src="/assets/site.js?v=3" defer></script>
@@ -120,7 +124,7 @@ ${['about', 'stack', 'github', 'beyond', 'resume'].map(k => `      <a href="#${k
     <p class="tagline mono"><span class="typed" id="typed" data-lines="${esc(t(P.typed).join('|'))}"></span><span class="caret" aria-hidden="true"></span></p>
     <blockquote class="quote">“${esc(t(P.quote))}”</blockquote>
     <div class="actions">
-${P.links.map(l => `      <a class="btn" href="${l.url}"${ext(l.url)}>${use(l.icon)}${esc(t(l.label))}</a>`).join('\n')}
+${P.links.map(l => `      <a class="btn" href="${l.url}"${ext(l.url)}>${use(l.icon)}${esc(t(l.label))}${level(l) ? `<span class="lvl mono">${esc(level(l))}</span>` : ''}</a>`).join('\n')}
       <a class="btn btn-primary" href="#resume">${use('dl')}${esc(t(U.heroResume))}</a>
     </div>
   </section>
@@ -207,7 +211,7 @@ const badge = (label, color, logo, extra = '') => {
 const E = (o) => I(o, 'en');
 function readme() {
   const typed = encodeURIComponent(`Hey 👋, I'm ${P.name};${E(P.typed).join(' | ')}`).replace(/%20/g, '+');
-  const links = P.links.map(l => `[![${E(l.label)}](${badge(E(l.label), l.badge.color, l.badge.logo)})](${l.url})`).join('\n');
+  const links = P.links.map(l => `[![${E(l.label)}](${badge(E(l.label) + (level(l) ? ' ' + level(l) : ''), l.badge.color, l.badge.logo)})](${l.url})`).join('\n');
   const stack = P.stack.map(g => `### ${g.emoji} ${E(g.title)}\n${g.items.map(i => `![${i.name}](${badge(i.name, i.color, i.logo)})`).join('\n')}`).join('\n\n');
   const beyond = P.beyond.items.map(b => `| ${b.icon} ${E(b.title)} | ${E(b.text)} |`).join('\n');
   const projects = P.projects.map(p => `- ${p.icon} ${p.url ? `[**${E(p.title)}**](${p.url})` : `**${E(p.title)}**`} — ${E(p.text)}`).join('\n');

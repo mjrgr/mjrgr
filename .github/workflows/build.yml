@@ -6,6 +6,9 @@ on:
   push:
     paths: ["data/**", "scripts/**", "assets/**", ".github/workflows/build.yml"]
   workflow_dispatch:
+  # Niveau BeTrail : relu chaque lundi (il ne change qu'après une course)
+  schedule:
+    - cron: "17 5 * * 1"
 
 permissions:
   contents: write
@@ -25,6 +28,14 @@ jobs:
         with:
           node-version: "22"
 
+      - name: BeTrail level (data/betrail.json)
+        env:
+          BETRAIL_API_ID: ${{ secrets.BETRAIL_API_ID }}
+          BETRAIL_API_KEY: ${{ secrets.BETRAIL_API_KEY }}
+          BETRAIL_NAME: ${{ secrets.BETRAIL_NAME }}
+          BETRAIL_BIRTH: ${{ secrets.BETRAIL_BIRTH }}
+        run: node scripts/betrail.mjs
+
       - name: Generate index.html, README.md and cv/*.html
         run: node scripts/build.mjs
 
@@ -43,7 +54,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Chrome ne produit pas des PDF reproductibles octet pour octet : on ne les commite
           # que si le HTML des CV (ou le site/README) a réellement changé.
-          git add index.html fr/ es/ it/ README.md cv/
+          git add index.html fr/ es/ it/ README.md cv/ data/betrail.json 2>/dev/null || git add index.html fr/ es/ it/ README.md cv/
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git add cv-mjg-fr.pdf cv-mjg-en.pdf
           git commit -m "build: regenerate site, README and CV PDFs from data/profile.json"

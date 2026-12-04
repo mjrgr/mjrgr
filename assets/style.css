@@ -33,6 +33,7 @@ h1 { margin: 0 0 14px; font-size: clamp(32px, 6vw, 56px); line-height: 1.05; let
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font-weight: 500; font-size: 13.5px; text-decoration: none; transition: transform var(--t), background var(--t), border-color var(--t); }
 .btn:hover { background: var(--surface-2); transform: translateY(-1px); }
+.btn .lvl { margin-left: 2px; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-2); font-size: 12px; font-weight: 600; color: var(--accent); }
 .btn-primary { background: var(--accent); border-color: transparent; color: #0B0F12; }
 .btn-primary:hover { background: color-mix(in srgb, var(--accent) 88%, white); }
 
