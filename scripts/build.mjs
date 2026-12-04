@@ -9,7 +9,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = JSON.parse(readFileSync(join(ROOT, 'data/profile.json'), 'utf8'));
 // Niveau BeTrail : écrit par scripts/betrail.mjs (CI, clé d'API en secret GitHub) ; absent → bouton sans niveau
 const BETRAIL = existsSync(join(ROOT, 'data/betrail.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/betrail.json'), 'utf8')) : null;
-const level = (l) => (l.id === 'betrail' && BETRAIL && BETRAIL.level != null) ? String(BETRAIL.level) : '';
+// Indice ITRA : champ « level » du lien dans profile.json, tenu à la main (itra.run impose un captcha aux robots)
+const level = (l) => (l.id === 'betrail' && BETRAIL && BETRAIL.level != null) ? String(BETRAIL.level) : (l.level != null ? String(l.level) : '');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // **gras** → <b>, [texte](https://… ou /…) → <a> (texte déjà échappé ; ext() est défini plus bas, appelé au rendu)
 const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
@@ -37,6 +38,7 @@ const ICONS = {
   in: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>',
   link: '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
   strava: '<path fill="currentColor" stroke="none" d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/>',
+  mtn: '<path d="m2 20 7-12 4 6 2-3 7 9z"/><path d="m7 11.5 2 1.5 2-2"/>',
   run: '<circle cx="15" cy="4" r="2"/><path d="m8 22 3-7 3 2v5M5 13l3-4 4-1 3 3 4 1M9 11l-2 6"/>',
   gh: '<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1s-1.2-.4-3.9 1.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.5 3.3 6.7 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/>',
 };
